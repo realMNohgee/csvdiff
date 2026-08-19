@@ -1,4 +1,5 @@
 # csvdiff 🔀
+![CI](https://github.com/realMNohgee/csvdiff/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Diff two CSV files — find added, removed, and changed rows.** Zero dependencies, pure Python stdlib.
 
